@@ -2,9 +2,7 @@
 <phpunit xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
          xsi:noNamespaceSchemaLocation="https://schema.phpunit.de/12.5/phpunit.xsd"
          bootstrap="vendor/davidhirtz/yii2-skeleton/config/bootstrap.php"
-         failOnDeprecation="true"
-         failOnNotice="true"
-         failOnWarning="true">
+         failOnAllIssues="true">
     <testsuites>
         <testsuite name="tests">
             <directory>tests</directory>
